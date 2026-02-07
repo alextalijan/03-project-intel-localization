@@ -16,6 +16,56 @@ body {
 	color: #0f172a;
 }
 
+/* ========== NEWSLETTER SECTION ========== */
+/* Keep the newsletter area clean and centered */
+.newsletter-section {
+	border-top: 1px solid #e2e8f0; /* Subtle divider from timeline */
+	padding: 96px 0; /* More vertical space overall */
+}
+
+/* Simple letter icon styling */
+.newsletter-icon {
+	width: 42px;
+	height: 42px;
+	fill: none;
+	stroke: #0088d1;
+	stroke-width: 2;
+}
+
+/* Heading text for the newsletter */
+.newsletter-title {
+	font-size: 22px;
+	font-weight: 600;
+	color: #0f172a;
+	margin: 0; /* Keep the icon and text tight in one row */
+}
+
+/* Add more vertical space between heading and form */
+.newsletter-form {
+	margin-top: 24px;
+}
+
+/* Keep the input group from getting too wide */
+.newsletter-input-group {
+	max-width: 520px;
+	width: 100%;
+}
+
+/* Make the button match the hero blue */
+.newsletter-button {
+	background-color: #0088d1;
+	border-color: #0088d1;
+	padding: 12px 24px; /* Bigger button size */
+	min-width: 140px; /* Make the button take up more space */
+	white-space: nowrap; /* Keep text on one line */
+}
+
+.newsletter-button:hover,
+.newsletter-button:focus {
+	background-color: #0076b8;
+	border-color: #0076b8;
+}
+
 /* Header with blue gradient background */
 .header {
 	background: linear-gradient(135deg, #0088d1 0%, #0057a5 100%);

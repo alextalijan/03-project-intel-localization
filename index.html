@@ -212,5 +212,37 @@
       </div>
     </div>
   </section>
+
+  <!-- Newsletter Section (full white background) -->
+  <section class="newsletter-section bg-white py-5">
+    <div class="container text-center">
+      <!-- Section heading with icon -->
+      <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
+        <!-- Simple letter icon (inline SVG) -->
+        <svg class="newsletter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm0 2 8 5 8-5" />
+        </svg>
+        <p class="newsletter-title mb-0">Sign up for our sustainability newsletter</p>
+      </div>
+
+      <!-- Newsletter form -->
+      <form class="newsletter-form d-flex justify-content-center">
+        <!-- Invisible label for accessibility -->
+        <label for="newsletter-email" class="visually-hidden">Email address</label>
+        <div class="d-flex flex-column flex-sm-row gap-3 newsletter-input-group">
+          <input
+            type="email"
+            id="newsletter-email"
+            name="newsletter-email"
+            class="form-control"
+            placeholder="Your email address"
+            aria-label="Your email address"
+            required
+          />
+          <button class="btn btn-primary newsletter-button" type="submit">Sign Up</button>
+        </div>
+      </form>
+    </div>
+  </section>
 </body>
 </html>
