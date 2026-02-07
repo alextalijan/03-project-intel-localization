@@ -37,12 +37,6 @@ body {
 	font-size: 22px;
 	font-weight: 600;
 	color: #0f172a;
-	margin: 0; /* Keep the icon and text tight in one row */
-}
-
-/* Add more vertical space between heading and form */
-.newsletter-form {
-	margin-top: 24px;
 }
 
 /* Keep the input group from getting too wide */
@@ -66,6 +60,16 @@ body {
 	border-color: #0076b8;
 }
 
+/* ========== FOOTER ========== */
+.footer {
+	background: #f5f7fa; /* Match page background */
+	padding: 20px 0;
+}
+
+.footer-text {
+	color: #64748b;
+}
+
 /* Header with blue gradient background */
 .header {
 	background: linear-gradient(135deg, #0088d1 0%, #0057a5 100%);
@@ -82,13 +86,11 @@ body {
 }
 
 .h1 {
-	margin: 20px 0 10px;
 	font-size: 60px;
 	letter-spacing: 1px;
     font-family: Roboto, sans-serif;
 	padding-bottom: 20px;
     max-width: 18ch; /* Default wider heading on larger screens */
-    margin: 0 auto;
 }
 
 /* Centered break line below h1, same width as logo */
@@ -102,7 +104,7 @@ body {
 }
 
 .description {
-	margin: 20px auto 0;
+	margin: 20px 0 0;
 	max-width: 70ch; /* Default wider description on larger screens */
 	font-size: 18px;
 	line-height: 1.5;
@@ -112,16 +114,12 @@ body {
 .timeline-intro {
 	margin: 60px 0 0px;
 	color: #334155;
-	font-size: 16px;
-    opacity: 0.7;
 }
 
 /* Mobile version of timeline intro */
 .timeline-intro-mobile {
 	margin: 80px 0 0px;
 	color: #334155;
-	font-size: 16px;
-    opacity: 0.7;
 	display: none; /* Hidden by default */
 }
 
@@ -152,7 +150,6 @@ body {
 
 /* Scrollable track for the cards */
 .timeline-track {
-	gap: 24px; /* Space between cards */
 	overflow-x: auto; /* Allow horizontal scrolling */
 	overflow-y: visible;
 	scroll-snap-type: x mandatory; /* Snap cards while scrolling */
@@ -166,7 +163,6 @@ body {
 	left: 50%;
 	top: 32px; /* Sits above the cards */
 	transform: translateX(-50%);
-	text-align: center;
 	font-size: 18px;
 	color: #0088d1;
 	letter-spacing: 2px;
@@ -181,7 +177,6 @@ body {
 	height: 400px; /* Taller to match the wider card */
 	perspective: 1000px; /* Creates 3D space - distance from viewer to element */
 	position: relative; /* Keeps the card layers positioned correctly */
-	flex: 0 0 auto; /* Keep cards in one row for the carousel */
 	scroll-snap-align: start; /* Snap each card on scroll */
 }
 
