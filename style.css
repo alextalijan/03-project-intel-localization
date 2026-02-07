@@ -123,8 +123,8 @@ body {
 
 /* Light blue outline button for the 3-column section */
 .btn-outline-light-blue {
-	color: #0088d1;
-	border-color: #0088d1;
+	color: #006aa8;
+	border-color: #006aa8;
 	background-color: #ffffff;
 	opacity: 1; /* Ensure full visibility */
 }
@@ -132,8 +132,8 @@ body {
 .btn-outline-light-blue:hover,
 .btn-outline-light-blue:focus {
 	color: #ffffff;
-	background-color: #0088d1;
-	border-color: #0088d1;
+	background-color: #006aa8;
+	border-color: #006aa8;
 }
 
 /* Slightly larger h2 in the 3-column section */
