@@ -21,8 +21,24 @@ const applyDirection = () => {
 
   // Ensure the timeline carousel starts from the right in RTL
   const track = document.querySelector(".timeline-track");
-  if (track && shouldRtl) {
-    track.scrollLeft = track.scrollWidth;
+  if (track) {
+    // Cache original order once
+    if (!track.dataset.originalOrder) {
+      const original = Array.from(track.children).map((el) => el.outerHTML);
+      track.dataset.originalOrder = JSON.stringify(original);
+    }
+
+    if (shouldRtl) {
+      // Reverse order so the timeline starts from the end in RTL
+      const original = JSON.parse(track.dataset.originalOrder);
+      track.innerHTML = original.reverse().join("");
+      track.scrollLeft = track.scrollWidth;
+    } else {
+      // Restore original order in LTR
+      const original = JSON.parse(track.dataset.originalOrder);
+      track.innerHTML = original.join("");
+      track.scrollLeft = 0;
+    }
   }
 };
 
