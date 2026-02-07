@@ -52,6 +52,7 @@ body {
 	padding: 12px 24px; /* Bigger button size */
 	min-width: 140px; /* Make the button take up more space */
 	white-space: nowrap; /* Keep text on one line */
+	opacity: 1; /* Ensure full visibility */
 }
 
 .newsletter-button:hover,
@@ -68,6 +69,32 @@ body {
 
 .footer-text {
 	color: #475569;
+}
+
+/* Light blue outline button for the 3-column section */
+.btn-outline-light-blue {
+	color: #0088d1;
+	border-color: #0088d1;
+	background-color: #ffffff;
+	opacity: 1; /* Ensure full visibility */
+}
+
+.btn-outline-light-blue:hover,
+.btn-outline-light-blue:focus {
+	color: #ffffff;
+	background-color: #0088d1;
+	border-color: #0088d1;
+}
+
+/* Slightly larger h2 in the 3-column section */
+.section-h2 {
+	font-size: 1.375rem;
+}
+
+/* Extra spacing below the 3-column section */
+.extra-bottom-padding {
+	padding-bottom: 180px;
+	margin-bottom: 60px;
 }
 
 /* Header with blue gradient background */
