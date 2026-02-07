@@ -28,9 +28,32 @@ body {
 	text-align: right;
 }
 
-/* Reverse horizontal flow for the timeline carousel */
+/* Reverse horizontal flow for the timeline carousel in RTL (large screens) */
 [dir="rtl"] .timeline-track {
 	flex-direction: row-reverse;
+}
+
+/* On small screens in RTL, stack cards vertically like English */
+@media (max-width: 770px) {
+	[dir="rtl"] .timeline-track {
+		flex-direction: column;
+		align-items: center;
+		overflow-x: visible;
+		padding: 0;
+	}
+
+	/* Hide swipe hint when cards are stacked in RTL */
+	[dir="rtl"] .carousel-indicator {
+		display: none;
+	}
+
+	/* Stack cards vertically in RTL */
+	[dir="rtl"] .card-container {
+		position: static;
+		width: 100%;
+		max-width: 320px;
+		height: 400px;
+	}
 }
 
 /* Align card text for RTL reading */

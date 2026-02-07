@@ -15,6 +15,7 @@ const applyDirection = () => {
   const htmlLang = html.getAttribute("lang");
   const browserLang = navigator.language || "en";
   const shouldRtl = isRtlLanguage(htmlLang) || isRtlLanguage(browserLang);
+  const isSmallScreen = window.matchMedia("(max-width: 770px)").matches;
 
   html.setAttribute("dir", shouldRtl ? "rtl" : "ltr");
   html.classList.toggle("rtl", shouldRtl);
@@ -28,8 +29,8 @@ const applyDirection = () => {
       track.dataset.originalOrder = JSON.stringify(original);
     }
 
-    if (shouldRtl) {
-      // Reverse order so the timeline starts from the end in RTL
+    if (shouldRtl && !isSmallScreen) {
+      // Reverse order so the timeline starts from the end in RTL on large screens
       const original = JSON.parse(track.dataset.originalOrder);
       track.innerHTML = original.reverse().join("");
       track.scrollLeft = track.scrollWidth;
@@ -44,6 +45,9 @@ const applyDirection = () => {
 
 // Apply once on load
 window.addEventListener("DOMContentLoaded", applyDirection);
+
+// Re-apply on resize to keep small-screen order correct
+window.addEventListener("resize", applyDirection);
 
 // Watch for language changes (e.g., browser translation)
 const observer = new MutationObserver(applyDirection);
