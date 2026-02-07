@@ -36,7 +36,7 @@ body {
 .newsletter-title {
 	font-size: 22px;
 	font-weight: 600;
-	color: #0f172a;
+	color: #0b1324;
 }
 
 /* Keep the input group from getting too wide */
@@ -47,8 +47,8 @@ body {
 
 /* Make the button match the hero blue */
 .newsletter-button {
-	background-color: #0088d1;
-	border-color: #0088d1;
+	background-color: #0057a5;
+	border-color: #0057a5;
 	padding: 12px 24px; /* Bigger button size */
 	min-width: 140px; /* Make the button take up more space */
 	white-space: nowrap; /* Keep text on one line */
@@ -56,8 +56,8 @@ body {
 
 .newsletter-button:hover,
 .newsletter-button:focus {
-	background-color: #0076b8;
-	border-color: #0076b8;
+	background-color: #004b8a;
+	border-color: #004b8a;
 }
 
 /* ========== FOOTER ========== */
@@ -67,7 +67,7 @@ body {
 }
 
 .footer-text {
-	color: #64748b;
+	color: #475569;
 }
 
 /* Header with blue gradient background */

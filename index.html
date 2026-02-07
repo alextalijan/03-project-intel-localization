@@ -33,25 +33,26 @@
     </div>
   </header>
 
-  <div class="container">
-    <div class="row">
-      <div class="col-12">
-        <p class="timeline-intro text-center opacity-75">Scroll to view timeline | Hover over cards to learn more!</p>
-        <p class="timeline-intro-mobile text-center opacity-75">Click on the cards to learn more</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Timeline Cards Section -->
-  <section class="timeline-section position-relative">
+  <main>
     <div class="container">
       <div class="row">
         <div class="col-12">
-          <!-- Carousel hint (stays centered, does not scroll with the cards) -->
-          <div class="carousel-indicator text-center" aria-hidden="true">↔</div>
+          <p class="timeline-intro text-center opacity-75">Scroll to view timeline | Hover over cards to learn more!</p>
+          <p class="timeline-intro-mobile text-center opacity-75">Click on the cards to learn more</p>
+        </div>
+      </div>
+    </div>
 
-          <!-- Scrollable track for the cards -->
-          <div class="timeline-track d-flex flex-nowrap align-items-center gap-4">
+    <!-- Timeline Cards Section -->
+    <section class="timeline-section position-relative">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <!-- Carousel hint (stays centered, does not scroll with the cards) -->
+            <div class="carousel-indicator text-center" aria-hidden="true">↔</div>
+
+            <!-- Scrollable track for the cards -->
+            <div class="timeline-track d-flex flex-nowrap align-items-center gap-4">
 
       <!-- Card 1: 1968 -->
       <div class="card-container flex-shrink-0" tabindex="0" aria-label="1968 — Intel Founded. NM Electronics renamed to Intel Corporation by Robert Noyce and Gordon Moore.">
@@ -223,51 +224,52 @@
           </div>
         </div>
       </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Newsletter Section (full white background) -->
-  <section class="newsletter-section bg-white">
-    <div class="container">
-      <div class="row justify-content-center text-center">
-        <div class="col-12">
-          <!-- Section heading with icon -->
-          <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
-            <!-- Simple letter icon (inline SVG) -->
-            <svg class="newsletter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-              <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm0 2 8 5 8-5" />
-            </svg>
-            <p class="newsletter-title mb-0">Sign up for our sustainability newsletter</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="row justify-content-center">
-        <div class="col-12">
-          <!-- Newsletter form -->
-          <form class="newsletter-form d-flex justify-content-center mt-4">
-            <!-- Invisible label for accessibility -->
-            <label for="newsletter-email" class="visually-hidden">Email address</label>
-            <div class="d-flex flex-column flex-sm-row gap-3 newsletter-input-group">
-              <input
-                type="email"
-                id="newsletter-email"
-                name="newsletter-email"
-                class="form-control"
-                placeholder="Your email address"
-                aria-label="Your email address"
-                required
-              />
-              <button class="btn btn-primary newsletter-button" type="submit">Sign Up</button>
             </div>
-          </form>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- Newsletter Section (full white background) -->
+    <section class="newsletter-section bg-white">
+      <div class="container">
+        <div class="row justify-content-center text-center">
+          <div class="col-12">
+            <!-- Section heading with icon -->
+            <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
+              <!-- Simple letter icon (inline SVG) -->
+              <svg class="newsletter-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Zm0 2 8 5 8-5" />
+              </svg>
+              <p class="newsletter-title mb-0">Sign up for our sustainability newsletter</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-12">
+            <!-- Newsletter form -->
+            <form class="newsletter-form d-flex justify-content-center mt-4">
+              <!-- Invisible label for accessibility -->
+              <label for="newsletter-email" class="visually-hidden">Email address</label>
+              <div class="d-flex flex-column flex-sm-row gap-3 newsletter-input-group">
+                <input
+                  type="email"
+                  id="newsletter-email"
+                  name="newsletter-email"
+                  class="form-control"
+                  placeholder="Your email address"
+                  aria-label="Your email address"
+                  required
+                />
+                <button class="btn btn-primary newsletter-button" type="submit">Sign Up</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
