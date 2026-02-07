@@ -20,7 +20,6 @@ body {
 .header {
 	background: linear-gradient(135deg, #0088d1 0%, #0057a5 100%);
 	color: #ffffff;
-	text-align: center;
 	padding: 60px 20px;
     width: 100vw;
 }
@@ -40,7 +39,6 @@ body {
 	padding-bottom: 20px;
     max-width: 18ch; /* Default wider heading on larger screens */
     margin: 0 auto;
-	text-transform: uppercase;
 }
 
 /* Centered break line below h1, same width as logo */
@@ -62,7 +60,6 @@ body {
 
 /* Timeline intro text */
 .timeline-intro {
-	text-align: center;
 	margin: 60px 0 0px;
 	color: #334155;
 	font-size: 16px;
@@ -71,7 +68,6 @@ body {
 
 /* Mobile version of timeline intro */
 .timeline-intro-mobile {
-	text-align: center;
 	margin: 80px 0 0px;
 	color: #334155;
 	font-size: 16px;
@@ -95,7 +91,6 @@ body {
 	max-width: 1200px;
 	margin: 25px auto;
 	padding: 56px 0; /* Extra room so flips aren't clipped */
-	position: relative; /* For positioning the swipe hint */
 }
 
 /* Wider carousel on large screens */
@@ -107,14 +102,11 @@ body {
 
 /* Scrollable track for the cards */
 .timeline-track {
-	display: flex; /* Horizontal carousel on larger screens */
-	flex-wrap: nowrap;
 	gap: 24px; /* Space between cards */
 	overflow-x: auto; /* Allow horizontal scrolling */
 	overflow-y: visible;
 	scroll-snap-type: x mandatory; /* Snap cards while scrolling */
 	scroll-padding: 32px 32px; /* Keep snap aligned with padding */
-	align-items: center;
 	padding: 32px 32px; /* Match the scroll padding */
 }
 
@@ -145,8 +137,6 @@ body {
 
 /* Inner card: The element that actually rotates */
 .timeline-card {
-	width: 100%;
-	height: 100%;
 	position: relative;
 	transition: transform 0.8s ease; /* Smooth rotation over 0.8 seconds */
 	transform-style: preserve-3d; /* Makes child elements exist in 3D space */
@@ -188,9 +178,6 @@ body {
 /* Front: Visible by default (rotateY = 0°) */
 .card-front {
 	background: #ffffff;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
 }
 
 /* Back: Pre-rotated 180° so it faces forward when card flips */
@@ -199,10 +186,6 @@ body {
 	background: #0088d1;
 	color: #ffffff;
 	transform: rotateY(180deg); /* Flipped to face backward initially */
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	text-align: center;
 	padding: 30px;
 }
 

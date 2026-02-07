@@ -4,17 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <!-- Bootstrap CSS (utility classes for spacing, alignment, and layout) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <!-- Header / Hero Section -->
-  <header class="header">
+  <header class="header text-center">
     <div>
       <!-- Ask Copilot to teach you about `.svg`. 🙂 You'll need to resize the logo with CSS. -->
       <img src="img/intel-header-logo.svg" alt="Intel Logo" class="logo" />
       <!-- Main Heading -->
-      <h1 class="h1">
+      <h1 class="h1 text-uppercase">
         Sustainability Through the Ages
       </h1>
 
@@ -27,26 +29,26 @@
     </div>
   </header>
 
-  <p class="timeline-intro">Scroll to view timeline | Hover over cards to learn more!</p>
-  <p class="timeline-intro-mobile">Click on the cards to learn more</p>
+  <p class="timeline-intro text-center">Scroll to view timeline | Hover over cards to learn more!</p>
+  <p class="timeline-intro-mobile text-center">Click on the cards to learn more</p>
 
   <!-- Timeline Cards Section -->
-  <section class="timeline-section">
+  <section class="timeline-section position-relative">
     <!-- Carousel hint (stays centered, does not scroll with the cards) -->
     <div class="carousel-indicator" aria-hidden="true">↔</div>
 
     <!-- Scrollable track for the cards -->
-    <div class="timeline-track">
+    <div class="timeline-track d-flex flex-nowrap align-items-center">
 
       <!-- Card 1: 1968 -->
       <div class="card-container" tabindex="0" aria-label="1968 — Intel Founded. NM Electronics renamed to Intel Corporation by Robert Noyce and Gordon Moore.">
-        <div class="timeline-card">
-          <div class="card-front">
+        <div class="timeline-card w-100 h-100">
+          <div class="card-front d-flex flex-column align-items-center">
             <img src="img/1.jpg" alt="Intel Founded 1968" class="card-image">
             <h2>1968</h2>
             <h3>Intel Founded</h3>
           </div>
-          <div class="card-back">
+          <div class="card-back d-flex flex-column justify-content-center text-center">
             <h2>1968 - Intel Founded</h2>
             <p>
               Robert Noyce and Gordon Moore rename the newly formed company 
@@ -59,13 +61,13 @@
 
     <!-- Card 2: 1971 -->
     <div class="card-container" tabindex="0" aria-label="1971 — First Microprocessor. Intel debuts the 4004, the world's first commercial microprocessor.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/2.jpg" alt="First Microprocessor 1971" class="card-image">
           <h2>1971</h2>
           <h3>First Microprocessor</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>1971 - First Microprocessor</h2>
           <p>
             Intel debuts the 4004, the world's first commercial microprocessor, 
@@ -78,13 +80,13 @@
 
     <!-- Card 3: 1978 -->
     <div class="card-container" tabindex="0" aria-label="1978 — 8086 Processor launches, establishing the x86 architecture.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/3.jpg" alt="8086 Processor 1978" class="card-image">
           <h2>1978</h2>
           <h3>8086 Processor</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>1978 - 8086 Processor</h2>
           <p>
             Launch of the 8086 processor, establishing the x86 architecture 
@@ -96,13 +98,13 @@
 
     <!-- Card 4: 1985 -->
     <div class="card-container" tabindex="0" aria-label="1985 — 386 Processor with 32-bit architecture improves performance and multitasking.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/4.jpg" alt="386 Processor 1985" class="card-image">
           <h2>1985</h2>
           <h3>386 Processor</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>1985 - 386 Processor</h2>
           <p>
             Intel introduces the 386 processor with 32-bit architecture, 
@@ -115,13 +117,13 @@
 
     <!-- Card 5: 2006 -->
     <div class="card-container" tabindex="0" aria-label="2006 — Peak GHG emissions; later reduced through abatement and renewable energy investments.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/5.jpg" alt="Peak GHG Emissions 2006" class="card-image">
           <h2>2006</h2>
           <h3>Peak GHG Emissions</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>2006 - Peak GHG Emissions</h2>
           <p>
             This year marks Intel's highest annual greenhouse gas emissions 
@@ -135,13 +137,13 @@
 
     <!-- Card 6: 2020 -->
     <div class="card-container" tabindex="0" aria-label="2020 — RISE strategy and 2030 goals drive progress on climate, water, and waste.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/6.jpg" alt="RISE Strategy 2020" class="card-image">
           <h2>2020</h2>
           <h3>RISE Strategy</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>2020 - RISE Strategy</h2>
           <p>
             Intel launches its RISE (Responsible, Inclusive, Sustainable, 
@@ -154,13 +156,13 @@
 
     <!-- Card 7: 2022 -->
     <div class="card-container" tabindex="0" aria-label="2022 — Commitment to achieve net-zero Scope 1 & 2 emissions by 2040.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/7.jpg" alt="Net-Zero By 2040 2022" class="card-image">
           <h2>2022</h2>
           <h3>Net-Zero By 2040</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>2022 - Net-Zero By 2040</h2>
           <p>
             Intel announces its commitment to achieve net-zero greenhouse 
@@ -173,13 +175,13 @@
 
     <!-- Card 8: 2023 -->
     <div class="card-container" tabindex="0" aria-label="2023 — 99% renewable electricity achieved worldwide.">
-      <div class="timeline-card">
-        <div class="card-front">
+      <div class="timeline-card w-100 h-100">
+        <div class="card-front d-flex flex-column align-items-center">
           <img src="img/8.jpg" alt="Renewable Electricity 2023" class="card-image">
           <h2>2023</h2>
           <h3>Renewable Electricity</h3>
         </div>
-        <div class="card-back">
+        <div class="card-back d-flex flex-column justify-content-center text-center">
           <h2>2023 - Renewable Electricity</h2>
           <p>
             The company achieves 99% renewable electricity usage worldwide, 
@@ -192,13 +194,13 @@
 
       <!-- Card 9: 2024 -->
       <div class="card-container" tabindex="0" aria-label="2024 — First Sustainability Summit advances sustainable semiconductor manufacturing.">
-        <div class="timeline-card">
-          <div class="card-front">
+        <div class="timeline-card w-100 h-100">
+          <div class="card-front d-flex flex-column align-items-center">
             <img src="img/9.jpg" alt="Sustainability Summit 2024" class="card-image">
             <h2>2024</h2>
             <h3>Sustainability Summit</h3>
           </div>
-          <div class="card-back">
+          <div class="card-back d-flex flex-column justify-content-center text-center">
             <h2>2024 - Sustainability Summit</h2>
             <p>
               Intel hosts its first Sustainability Summit, uniting suppliers, 
