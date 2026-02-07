@@ -16,11 +16,61 @@ body {
 	color: #0f172a;
 }
 
+/* ========== RTL SUPPORT ========== */
+/* Flip text flow and alignment when RTL is active */
+.rtl body {
+	direction: rtl;
+	text-align: right;
+}
+
+/* Keep centered text centered in RTL as well */
+/* In RTL, align centered text to the right for reading flow */
+.rtl .text-center {
+	text-align: right;
+}
+
+/* Reverse horizontal flow for the timeline carousel */
+.rtl .timeline-track {
+	flex-direction: row-reverse;
+}
+
+/* Align card text for RTL reading */
+.rtl .card-front,
+.rtl .card-back {
+	text-align: right;
+}
+
+/* Align the 3-column section content to the right in RTL */
+.rtl .three-column-section {
+	text-align: right;
+}
+
+/* Right-align newsletter content and form in RTL */
+.rtl .newsletter-section {
+	text-align: right;
+}
+
+.rtl .newsletter-form {
+	justify-content: flex-end;
+}
+
+/* Flip newsletter form order on larger screens */
+@media (min-width: 576px) {
+	.rtl .newsletter-input-group {
+		flex-direction: row-reverse;
+	}
+}
+
 /* ========== NEWSLETTER SECTION ========== */
 /* Keep the newsletter area clean and centered */
 .newsletter-section {
 	border-top: 1px solid #e2e8f0; /* Subtle divider from timeline */
 	padding: 96px 0; /* More vertical space overall */
+}
+/* Use the dir attribute so RTL works even without the helper class */
+[dir="rtl"] body {
+	direction: rtl;
+	text-align: right;
 }
 
 /* Simple letter icon styling */
@@ -28,17 +78,27 @@ body {
 	width: 42px;
 	height: 42px;
 	fill: none;
+[dir="rtl"] .text-center {
+	text-align: right;
+}
 	stroke: #0088d1;
 	stroke-width: 2;
 }
 
 /* Heading text for the newsletter */
+[dir="rtl"] .timeline-track {
+	flex-direction: row-reverse;
+}
 .newsletter-title {
 	font-size: 22px;
 	font-weight: 600;
 	color: #0b1324;
 }
 
+[dir="rtl"] .card-front,
+[dir="rtl"] .card-back {
+	text-align: right;
+}
 /* Keep the input group from getting too wide */
 .newsletter-input-group {
 	max-width: 520px;
@@ -46,21 +106,33 @@ body {
 }
 
 /* Make the button match the hero blue */
+[dir="rtl"] .newsletter-input-group {
+	flex-direction: row-reverse;
+}
 .newsletter-button {
 	background-color: #0057a5;
 	border-color: #0057a5;
 	padding: 12px 24px; /* Bigger button size */
 	min-width: 140px; /* Make the button take up more space */
+[dir="rtl"] .three-column-section {
+	text-align: right;
+}
 	white-space: nowrap; /* Keep text on one line */
 	opacity: 1; /* Ensure full visibility */
 }
 
 .newsletter-button:hover,
+[dir="rtl"] .newsletter-section {
+	text-align: right;
+}
 .newsletter-button:focus {
 	background-color: #004b8a;
 	border-color: #004b8a;
 }
 
+[dir="rtl"] .newsletter-form {
+	justify-content: flex-end;
+}
 /* ========== FOOTER ========== */
 .footer {
 	background: #f5f7fa; /* Match page background */
